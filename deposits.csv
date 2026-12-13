@@ -1,0 +1,4 @@
+automatic_payout_id,currency,amount
+po_A,usd,100
+po_B,usd,500
+,usd,90
