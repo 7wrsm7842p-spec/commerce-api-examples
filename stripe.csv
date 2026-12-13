@@ -1,0 +1,5 @@
+automatic_payout_id,balance_transaction_id,currency,net
+po_A,txn_1,usd,120.25
+po_A,txn_2,usd,-20.25
+po_B,txn_3,usd,520
+po_C,txn_4,usd,90
